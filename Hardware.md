@@ -15,7 +15,7 @@ Esta sección documenta la arquitectura electrónica, la distribución física d
 
 ## Recorrido de la Placa (Board Tour)
 
-![SwimCore PCB Top](https://raw.githubusercontent.com/TU_USUARIO/SwimCore/main/Images/pcb_top.jpeg)
+![SwimCore PCB Top](https://raw.githubusercontent.com/victoriavbon/SwimCore/main/Images/pcb_top.jpeg)
 *Figura 1. Vista superior de la PCB SwimCore Rev 1.0 ($46 \times 29\text{ mm}$, 2 capas) sin ensamblar.*
 
 ### Conectores y Puntos de Prueba
