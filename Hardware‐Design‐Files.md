@@ -4,8 +4,8 @@ Todos los archivos de diseño y manufactura generados en **Altium Designer** se 
 
 | Archivo | Contenido |
 | :--- | :--- |
-| **[Esquemático (PDF)](https://github.com/victoriavbon/SwimCore/blob/main/HW_Package/Schematic/SwimCore_Schematic.pdf)** | Esquemático completo Rev 1.0 (`EsquematicoProyectoSMD_ESP.pdf`) + Board Stack Report |
-| **[BOM de Altium](https://github.com/victoriavbon/SwimCore/blob/main/HW_Package/BOM/SwimCore_BOM.BomDoc)** | Lista de materiales exportada desde Altium (`Proyecto_Final_RegA_SMD.BomDoc`) |
+| **[Esquemático (PDF)](https://github.com/victoriavbon/SwimCore/blob/main/HW_Package/Schematic/SwimCore_Schematic.pdf)** | Esquemático completo Rev 1.0 (`SwimCore_Schematic.pdf`) + Board Stack Report |
+| **[BOM de Altium](https://github.com/victoriavbon/SwimCore/blob/main/HW_Package/BOM/SwimCore_BOM.BomDoc)** | Lista de materiales exportada desde Altium (`SwimCore_BOM.BomDoc`) |
 | **[Paquete Gerber y DRC (ZIP)](https://github.com/victoriavbon/SwimCore/blob/main/HW_Package/Gerber/SwimCore_GerberFiles.zip)** | Archivos de fabricación (Gerbers, taladros NC Drill y reporte DRC) |
 
 ---
