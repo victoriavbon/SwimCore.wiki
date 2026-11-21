@@ -6,7 +6,7 @@ Documentación operativa completa de **SwimCore Rev 1.0**: Guía de Inicio Rápi
 
 ## 1. Guía de Inicio Rápido (Quick Start Guide)
 
-1. **Carga inicial:** Conecta un cable USB-C al módulo cargador **TP4056** hasta que el LED indicador muestre carga completa (batería LiPo al 100%, ~$4.2\text{ V}$).
+1. **Carga inicial:** Conecta un cable USB-C al módulo cargador **TP4056** hasta que el LED indicador muestre carga completa (batería LiPo al 100%, ~ $4.2\text{ V}$).
 2. **Encendido:** Desliza el interruptor maestro **`J_SW`** a la posición de encendido (*ON*).
 3. **Verificación de arranque:** El motor emitirá **1 pulso corto** confirmando que la pantalla OLED y el IMU respondieron correctamente en el bus I²C.
 4. **Cuenta regresiva (10 s):** La pantalla mostrará `PREPARANDO NADO` con una cuenta regresiva de 10 segundos para que te acomodes en el carril. Durante este periodo el cronómetro y el contador permanecen en cero.
