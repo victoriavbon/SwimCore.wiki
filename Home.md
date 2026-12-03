@@ -4,6 +4,12 @@
 
 SwimCore integra un microcontrolador **Seeed Studio XIAO ESP32-S3**, una unidad de medición inercial (IMU) de 6 ejes **ICM-42670-P**, una pantalla **OLED de 0.96"** y un **motor háptico de vibración** sobre una PCB personalizada de 2 capas ($46 \times 29\text{ mm}$). El sistema cuenta vueltas de 25 metros, calcula distancia y cronómetro en tiempo real, y emite alertas táctiles al completar cada bloque de 250 metros.
 
+---
+## Demostración de funcionamiento
+--- 
+https://github.com/user-attachments/assets/f40a49a0-d312-4148-a2ab-2b668dccf6d0
+---
+
 > **¿Nuevo aquí?** Revisa la guía de [Getting Started](Getting-Started) · Explora el [Hardware](Hardware) · Consulta los [Manuals](Manuals)
 
 ---
