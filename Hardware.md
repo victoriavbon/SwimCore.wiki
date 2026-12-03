@@ -17,6 +17,13 @@ Esta sección documenta la arquitectura electrónica, la distribución física d
 
 ![SwimCore PCB Top](https://raw.githubusercontent.com/victoriavbon/SwimCore/main/Images/pcb_top.jpeg)
 *Figura 1. Vista superior de la PCB SwimCore Rev 1.0 (46 × 29 mm) sin ensamblar.*
+### Vista Frontal (Top — Componentes SMD, OLED y Sensor)
+![SwimCore PCB Final Top](https://raw.githubusercontent.com/victoriavbon/SwimCore/main/Images/pcb_assembled_top.jpeg)
+*Figura 1. Vista superior de la PCB SwimCore Rev 1.0 (46 × 29 mm) ensamblada.*
+
+### Vista Trasera (Bottom — XIAO ESP32-S3 y Alimentación)
+![SwimCore PCB Final Bottom](https://raw.githubusercontent.com/victoriavbon/SwimCore/main/Images/pcb_assembled_bottom.jpeg)
+*Figura 2. Vista inferior de la PCB SwimCore Rev 1.0 ensamblada.*
 
 ### Conectores y Puntos de Prueba
 
